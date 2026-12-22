@@ -19,9 +19,9 @@ const _actionKind_name = "unknownpausevolumemute"
 var _actionKind_index = [...]uint8{0, 7, 12, 18, 22}
 
 func (i actionKind) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_actionKind_index)-1 {
+	if i < 0 || i > 3 {
 		return "actionKind(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _actionKind_name[_actionKind_index[idx]:_actionKind_index[idx+1]]
 }
