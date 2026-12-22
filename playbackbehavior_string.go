@@ -21,9 +21,9 @@ const _playbackBehavior_name = "unknownkeepPlayingpausemuffleduckmute"
 var _playbackBehavior_index = [...]uint8{0, 7, 18, 23, 29, 33, 37}
 
 func (i playbackBehavior) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_playbackBehavior_index)-1 {
+	if i < 0 || i > 5 {
 		return "playbackBehavior(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _playbackBehavior_name[_playbackBehavior_index[idx]:_playbackBehavior_index[idx+1]]
 }
